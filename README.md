@@ -6,13 +6,40 @@ Built by **Asdale Dynamics, LLC** (Indiana) for beginner-friendly, local-first e
 
 > **Education only.** This project is not medical advice, legal advice, or a guarantee of any exam result. Always confirm current exam rules with the official certifying body and take patient-care questions to a pharmacist. Never put patient information in a study tool.
 
+## Quick start
+
+From the project root:
+
+```bash
+python3 -m http.server 8000
+```
+
+Open `http://localhost:8000/site/`. In a second terminal, run the offline checks:
+
+```bash
+npm test
+```
+
+No install step, account, build tool, or internet connection is required for the site or the tests.
+
+## Why this exists
+
+Most exam prep assumes you have a clean two-hour block and a full night's sleep. Retail technicians often have neither. This project is designed around the real pattern: a long shift, a short break, and a brain that is done making decisions.
+
+It is different in four practical ways:
+
+- **Built for low energy.** Every session has a ten-minute minimum, a clear stopping point, and a shame-free way back after missed days.
+- **One place, no feed.** The manual, drills, flashcards, and trackers live in one local folder instead of another app with a streak counter and a notification schedule.
+- **Verification is part of the method.** AI helps draft schedules and practice, but exam rules, drug facts, and employer workflow are checked against the current official blueprint, a current reference, or the employer's training team.
+- **Printable and local-first.** The trackers are made for paper, and the site has no accounts, analytics, external fonts, or network calls.
+
 ## What is inside
 
 | Path | What it is |
 | --- | --- |
 | `docs/` | The full Markdown manual. Four substantial guides plus a mock-exam guide, a verification guide, and an index. |
-| `site/` | A static website with the same study path, interactive math drills, flashcards, and printable trackers. |
-| `test/` | Offline automated checks for links, word counts, content markers, math answers, and flashcard integrity. |
+| `site/` | A static website with the same study path, eight mixed practice questions, interactive math drills, flashcards, and printable trackers. |
+| `test/` | Offline automated checks for links, word counts, content markers, math answers, flashcard integrity, and local-first behavior. |
 | `idea.md` | The quality-gate note that explains the problem and the build decision. |
 | `LICENSE` | MIT License. |
 
@@ -37,12 +64,13 @@ No build step is required. The website is static HTML, CSS, and vanilla JavaScri
 
 ### 1. Run the website locally
 
-From this folder, start a small local server so the site can reach the Markdown manual and license file:
+From the project root, start a small local server so the browser can reach the Markdown manual and license file:
 
 ```bash
-cd ai-for-pharmacy-technician-exam-guide
 python3 -m http.server 8000
 ```
+
+Do not start the server inside `site/`. The pages intentionally link to `../docs/` and `../LICENSE`, so the project root needs to be the web root.
 
 Then open:
 
@@ -78,7 +106,7 @@ Or run the test runner directly:
 node --test test/*.test.js
 ```
 
-The checks verify that the required guides have at least 3,000 words each, all local links resolve, the required copyright line and Usage section are present, there are no unfinished-content markers, every math answer matches an independent calculation, and the flashcard deck is complete. All tests run offline.
+The checks verify that the required guides have at least 3,000 words each, all local links and anchors resolve, the required copyright line and Usage section are present, there are no unfinished-content markers, every math answer matches an independent calculation, the flashcard deck is complete, and the practice and printable tools are present. All tests run offline.
 
 ### 3. Read the Markdown guides directly
 
@@ -86,11 +114,11 @@ Open `docs/README.md` in any Markdown reader, or read the files in `docs/` as pl
 
 ### 4. Print the trackers
 
-Open `http://localhost:8000/site/printables.html` and use your browser's print function. The page includes a twelve-week progress tracker, session log, mock exam log, confidence log, source log, exam-day checklist, and blank drug-class cards. Print only the sheets you need.
+Open `http://localhost:8000/site/printables.html` and use your browser's print function. The page includes a twelve-week progress tracker, session log, mock exam log, confidence log, blueprint coverage audit, source log, exam-day checklist, and blank drug-class cards. Print only the sheets you need.
 
 ## Study path
 
-1. Read the schedule guide and choose a ten-minute minimum session.
+1. Read the schedule guide, run the twenty-minute audit if you are starting from phone apps or borrowed notes, and choose a ten-minute minimum session.
 2. Take a short diagnostic and make a one-page blueprint sheet.
 3. Practice the written math setup with the drills.
 4. Build a small, interleaved flashcard deck.

@@ -11,6 +11,7 @@ The goal is not to study more. The goal is to study in a way that fits the energ
 ## What this guide covers
 
 - Why after-shift studying fails when it is unstructured
+- How to start from phone apps and borrowed notes without throwing away what works
 - Seven principles that make short sessions work
 - An eight-week schedule skeleton you can scale up or down
 - 15-, 30-, and 45-minute session templates
@@ -33,6 +34,37 @@ Second, recognition feels like learning. Rereading notes and watching a video ca
 Third, massed practice creates a false sense of security. Doing forty math problems in one sitting can feel impressive. A week later, the method may be gone. Spacing the same problems across several days feels less impressive and works better.
 
 Fourth, shame makes people quit quietly. Missing one planned session turns into missing a week, because the inner story becomes "I already ruined it." A good plan assumes interruptions and includes a way back in.
+
+## If you are starting from phone apps and borrowed notes
+
+Most technicians do not begin with a clean shelf of verified materials. They begin with a question-of-the-day app, a folder of screenshots, a coworker's highlighted notes, and a vague memory of what someone said in the break room. That is not a moral failure. It is a starting point.
+
+The problem is that borrowed material often arrives without a source, a date, or a reason. A note that says "never do this" may have been true for one employer's software, one state's rule, or one version of a drug label. An app may be excellent at keeping a streak and weak at explaining why an answer is wrong. Neither is useless. Both need a filter.
+
+### The twenty-minute source audit
+
+Do this once, before you build the eight-week plan. It is not a purge, and it is not a judgment of the person who lent you the notes.
+
+1. **Make three piles.** Label them "keep for now," "verify before using," and "release." The release pile is for duplicates, blank pages, unreadable screenshots, and anything you cannot connect to a topic you actually need.
+2. **Pick one official anchor.** Download the current content outline from PTCB or NHA and keep it open. You do not need to memorize it. You need something higher than a screenshot to check against.
+3. **Check the notes for the basics.** Does each page have a source, a date, or at least a clear topic? If not, it goes in "verify before using." Do not spend an hour trying to reconstruct where a random note came from.
+4. **Choose ten facts to keep.** From the keep pile, pick ten high-yield facts you can explain in your own words. Write them as flashcards or short questions. Ten verified facts are more useful than a hundred unrecognized pages.
+5. **Keep the app as a supplement, not the plan.** If the app helps you practice during a break, keep it. Turn off the streak guilt. Use it for retrieval, then review the misses in your own error log. Do not let the app's category labels replace the official blueprint.
+6. **Close the folder.** Put the keep pile in one place and the verify pile in another. You are done for today. The goal is a smaller, safer starting point, not a perfect archive.
+
+### A note about borrowed notes and privacy
+
+Do not copy a coworker's notes that contain patient information, prescription details, or anything from a confidential employer system. If a page has a name, a prescription number, or a screenshot of a work screen, leave it out. Study notes should be about general concepts, not real people.
+
+### What to do with a note you cannot verify
+
+Write it on a "check later" list and move on. Do not build a flashcard from it, do not repeat it to a patient, and do not argue with anyone about it. Bring it to a pharmacist, a training coordinator, or the official source when you have the time. An unverified note is a question, not a fact.
+
+### What to do with an app that makes you feel behind
+
+An app that sends notifications at midnight and counts a broken streak as a personal failure is not a study plan. You can keep the question bank and ignore the guilt. If the app's reminders make you avoid studying altogether, turn off the notifications and use the app only when you choose to open it. The best app is the one you use for retrieval and then close.
+
+This audit is not about having the perfect materials. It is about making sure the materials you do have are small enough to review, safe enough to trust, and connected to the exam you are actually taking.
 
 ## Seven principles that make short sessions work
 

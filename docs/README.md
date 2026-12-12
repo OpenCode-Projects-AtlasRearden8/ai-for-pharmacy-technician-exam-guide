@@ -6,7 +6,7 @@ Education only. This manual is not medical advice, legal advice, or a guarantee 
 
 ## Start here
 
-1. Read [The After-Shift Study Schedule](01-study-schedule-with-ai.md) and choose your minimum session.
+1. If you are starting from phone apps and borrowed notes, use the twenty-minute source audit in [The After-Shift Study Schedule](01-study-schedule-with-ai.md), then choose your minimum session.
 2. Take a short diagnostic and make a one-page blueprint sheet with [Practice Questions That Actually Teach You Something](02-practice-questions-and-blueprints.md).
 3. Practice the written setup with [Pharmacy Math Drills](03-pharmacy-math-drills.md).
 4. Build a small deck with [Drug-Class Flashcards](04-drug-class-flashcards.md).
@@ -27,9 +27,11 @@ Education only. This manual is not medical advice, legal advice, or a guarantee 
 The static site in `site/` includes interactive, offline-friendly tools:
 
 - [Home and study path](../site/index.html)
+- [After-shift schedule and app/borrowed-note audit](../site/study-schedule.html)
+- [Practice cycle, confidence grid, and eight mixed questions](../site/practice.html)
 - [Interactive math drills](../site/math-drills.html)
 - [Interactive drug-class flashcards](../site/flashcards.html)
-- [Printable trackers, mock plan, and confidence log](../site/printables.html)
+- [Printable trackers, mock plan, confidence log, and blueprint audit](../site/printables.html)
 - [Official-source checklist](../site/verify.html)
 
 Open `site/index.html` directly, or serve the folder locally with the commands in the project README.
@@ -48,7 +50,7 @@ Retail pharmacy technicians studying for certification after work, especially pe
 
 ## Printing
 
-The printable pages are designed for standard letter paper. Open [the printables page](../site/printables.html) and use your browser's print function. Print only the pages you will use.
+The printable pages are designed for standard letter paper. Open [the printables page](../site/printables.html) and use your browser's print function. It includes a twelve-week tracker, session and mock-exam logs, a confidence log, a blueprint coverage audit, a source log, an exam-day checklist, and blank cards. Print only the pages you will use.
 
 ## Copyright
 

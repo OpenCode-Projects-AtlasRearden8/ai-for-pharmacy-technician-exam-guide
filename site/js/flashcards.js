@@ -139,7 +139,7 @@
     elements.cardExamples.textContent = "Examples: " + card.examples;
     elements.cardUse.textContent = "Common use category: " + card.use;
     elements.cardPoint.textContent = card.point;
-    elements.cardMonitoring.textContent = "Monitoring or caution: " + card.monitoring;
+    elements.cardMonitoring.textContent = card.monitoring;
     elements.answer.classList.toggle("hidden", !state.flipped);
     elements.flip.textContent = state.flipped ? "Hide answer" : "Show answer";
     updateCounts();

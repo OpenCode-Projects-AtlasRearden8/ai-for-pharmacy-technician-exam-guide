@@ -233,6 +233,12 @@ Keep a one-page sheet of facts you have checked and will use often:
 
 Review the sheet weekly. Update it when a source changes. Do not let it become a scrapbook of everything you have ever read. Keep it to what you need.
 
+### Turn the blueprint into a coverage audit
+
+A verified facts sheet tells you what is correct. A coverage audit tells you what you have actually practiced. Use the printable audit at [the printables page](../site/printables.html) to list each official domain and topic in your own words, then mark whether you have read it, practiced it, and retrieved it from memory. Check a box only when you have evidence, such as a practice score, a written explanation, or a card you answered without looking.
+
+The audit is deliberately simple. Its job is to expose the topics you have read but never practiced. Pick one of those topics each week and move it into a ten-minute retrieval session. If an official domain has no matching material in your notes, ask your training coordinator or find a current reference; do not assume the exam will skip it.
+
 ## When sources conflict
 
 1. Write both claims side by side.

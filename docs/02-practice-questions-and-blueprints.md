@@ -4,7 +4,7 @@ Most pharmacy technician study advice says the same thing: do lots of practice q
 
 This guide is for retail technicians preparing for PTCB or ExCPT who want a practice routine that fits short after-work sessions and produces evidence of what to fix. It is education only. It does not replace the official content outline, your employer's training, or the judgment of a pharmacist. It does not reproduce exam questions, and it does not promise a passing score.
 
-The companion pages are [the after-shift schedule](01-study-schedule-with-ai.md), [the pharmacy math drills](03-pharmacy-math-drills.md), [the drug-class flashcards](04-drug-class-flashcards.md), [the mock-exam and tracker guide](05-mock-exam-and-trackers.md), and [the source-verification guide](06-verify-answers-and-sources.md). Interactive practice lives at [the math drills page](../site/math-drills.html) and [the flashcards page](../site/flashcards.html).
+The companion pages are [the after-shift schedule](01-study-schedule-with-ai.md), [the pharmacy math drills](03-pharmacy-math-drills.md), [the drug-class flashcards](04-drug-class-flashcards.md), [the mock-exam and tracker guide](05-mock-exam-and-trackers.md), and [the source-verification guide](06-verify-answers-and-sources.md). Interactive practice lives at [the mixed practice page](../site/practice.html), [the math drills page](../site/math-drills.html), and [the flashcards page](../site/flashcards.html).
 
 ## Why a question bank can feel productive and still fail you
 

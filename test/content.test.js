@@ -203,6 +203,7 @@ test("required site pages and working tools are present", () => {
     "site/flashcards.html",
     "site/printables.html",
     "site/verify.html",
+    "site/favicon.svg",
     "site/css/style.css",
     "site/js/math-core.js",
     "site/js/math-drills.js",
@@ -224,6 +225,55 @@ test("required site pages and working tools are present", () => {
   assert.match(printablePage, /Twelve-week progress tracker/);
   assert.match(printablePage, /Mock exam log/);
   assert.match(printablePage, /Confidence log/);
+  assert.match(printablePage, /Blueprint coverage audit/);
+  const practicePage = read("site/practice.html");
+  assert.match(practicePage, /Try eight mixed questions/);
+  const practiceCards = practicePage.match(/<details class="card">/g) || [];
+  assert.ok(practiceCards.length >= 8, "practice page should include at least eight mixed questions");
+  for (const name of fs.readdirSync(path.join(root, "site")).filter((item) => item.endsWith(".html"))) {
+    assert.match(read(path.join("site", name)), /rel="icon" href="favicon\.svg"/, `${name} should declare the local favicon`);
+  }
+});
+
+test("the manual starts from real app and borrowed-note habits", () => {
+  const scheduleGuide = read("docs/01-study-schedule-with-ai.md");
+  const schedulePage = read("site/study-schedule.html");
+  assert.match(scheduleGuide, /If you are starting from phone apps and borrowed notes/);
+  assert.match(scheduleGuide, /twenty-minute source audit/i);
+  assert.match(schedulePage, /Starting from apps and borrowed notes/);
+});
+
+test("the flashcard UI does not duplicate its monitoring label", () => {
+  const flashcardUi = read("site/js/flashcards.js");
+  assert.doesNotMatch(
+    flashcardUi,
+    /["']Monitoring or caution:\s*["']\s*\+/,
+    "the HTML already provides the monitoring label; do not repeat it in the rendered value"
+  );
+});
+
+test("the static site is local-first and has no remote runtime dependencies", () => {
+  const htmlFiles = fs
+    .readdirSync(path.join(root, "site"))
+    .filter((name) => name.endsWith(".html"));
+  for (const name of htmlFiles) {
+    const file = path.join("site", name);
+    const text = read(file);
+    assert.doesNotMatch(
+      text,
+      /(?:src|action)\s*=\s*["']https?:/i,
+      `${file} should not load scripts, styles, or forms from a remote URL`
+    );
+    assert.doesNotMatch(
+      text,
+      /<link[^>]+rel=["']stylesheet["'][^>]+href=["']https?:/i,
+      `${file} should not load remote stylesheets`
+    );
+  }
+  const script = read("site/js/math-drills.js") + read("site/js/flashcards.js") + read("site/js/math-core.js");
+  assert.doesNotMatch(script, /\bfetch\s*\(/, "runtime JavaScript should not make network requests");
+  assert.doesNotMatch(script, /XMLHttpRequest/, "runtime JavaScript should not make network requests");
+  assert.doesNotMatch(read("site/css/style.css"), /@import\s+url\(\s*["']?https?:/i, "CSS should not import remote assets");
 });
 
 test("official source links are included for verification", () => {

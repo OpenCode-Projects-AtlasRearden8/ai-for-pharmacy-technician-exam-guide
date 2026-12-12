@@ -785,3 +785,16 @@ tr:last-child td {
     border-color: #000;
   }
 }
+
+details.card summary {
+  cursor: pointer;
+  color: var(--teal-dark);
+}
+
+details.card summary:hover {
+  color: var(--terracotta-dark);
+}
+
+details.card[open] {
+  border-color: var(--teal);
+}

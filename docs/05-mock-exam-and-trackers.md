@@ -129,6 +129,8 @@ The printable tracker at [the printables page](../site/printables.html) includes
 - A weekly session log for date, minutes, topic, accuracy, and one error note.
 - A mock exam log for date, length, score, domain breakdown, top errors, and repair actions.
 - A confidence log with four areas and an evidence sentence.
+- A blueprint coverage audit for the official domains and topics.
+- A source verification log for rules, math, and drug facts.
 - A one-page exam-day checklist.
 
 Print the pages you will actually use. A tracker that lives in a drawer is not a tracker. Put it where you study, or keep a digital copy and fill it in during the weekly review.
