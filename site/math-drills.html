@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive pharmacy math drills with hints and worked steps for pharmacy technician exam study. Runs offline in your browser.">
+  <title>Pharmacy Math Drills | Pharmacy Tech Study</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">After-Shift<span>Pharmacy Tech Study</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="study-schedule.html">Schedule</a>
+        <a href="practice.html">Practice</a>
+        <a href="math-drills.html" aria-current="page">Math drills</a>
+        <a href="flashcards.html">Flashcards</a>
+        <a href="printables.html">Printables</a>
+        <a href="verify.html">Verify</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-intro">
+      <p class="breadcrumb"><a href="index.html">Home</a> / Math drills</p>
+      <p class="eyebrow">Interactive practice</p>
+      <h1>Pharmacy math drills</h1>
+      <p>Write your setup before you answer. The worked steps appear after you check. Every question is original practice, not a remembered exam item.</p>
+      <div class="button-row">
+        <a class="button" href="../docs/03-pharmacy-math-drills.md">Read the full math guide</a>
+        <a class="button secondary" href="printables.html">Print a worksheet</a>
+      </div>
+    </div>
+
+    <div class="notice">
+      <p><strong>Education only.</strong> This is not a dosing reference for real patients. Follow the prescriber's order, your employer's policy, and a pharmacist's direction. Confirm the current exam calculator and rounding rules with the official certifying body.</p>
+    </div>
+
+    <div class="split">
+      <section class="tool" aria-labelledby="drill-heading">
+        <h2 id="drill-heading" style="margin-top:0;">Practice one question</h2>
+        <div class="quiz-meta">
+          <span id="mathCounter">Question 1</span>
+          <span>Session accuracy: <strong id="mathScore">0%</strong> · <span id="mathAttempted">0 checked</span></span>
+        </div>
+        <div class="progress-bar" role="progressbar" aria-label="Session accuracy" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <span id="mathProgress"></span>
+        </div>
+
+        <label class="tool-label" for="mathFilter">Choose a topic</label>
+        <select id="mathFilter">
+          <option value="all">All topics</option>
+        </select>
+
+        <p class="small" id="mathCategory" style="margin-top:1rem;">Days supply</p>
+        <p class="question-text" id="mathPrompt">Enable JavaScript to practice interactive questions. The full worked examples are in the math guide.</p>
+        <p class="small" id="mathHint"></p>
+        <p class="small" id="answerUnit"></p>
+
+        <form id="mathForm">
+          <label class="tool-label" for="mathAnswer">Your answer</label>
+          <input id="mathAnswer" name="answer" type="text" inputmode="decimal" autocomplete="off" aria-describedby="answerUnit">
+          <div class="button-row">
+            <button type="submit" id="checkBtn">Check answer</button>
+            <button type="button" class="secondary" id="nextBtn">Next question</button>
+            <button type="button" class="ghost" id="shuffleBtn">Shuffle</button>
+            <button type="button" class="ghost" id="resetBtn">Reset session</button>
+          </div>
+        </form>
+
+        <div class="feedback" id="mathFeedback" aria-live="polite">Check your setup before you answer. Write the units.</div>
+      </section>
+
+      <aside>
+        <div class="card">
+          <h2 style="margin-top:0;">The five-line setup</h2>
+          <ol>
+            <li><strong>Given:</strong> what the order or label tells you, with units.</li>
+            <li><strong>Find:</strong> what the question asks for, with the expected unit.</li>
+            <li><strong>Convert:</strong> any units that do not match.</li>
+            <li><strong>Set up:</strong> a proportion, dimensional analysis, or formula.</li>
+            <li><strong>Check:</strong> does the size, unit, and direction make sense?</li>
+          </ol>
+        </div>
+        <div class="card">
+          <h2 style="margin-top:0;">Core formulas</h2>
+          <ul>
+            <li>Days supply = total quantity ÷ quantity per day</li>
+            <li>Quantity = amount per dose × doses per day × days</li>
+            <li>Dilution: C1 × V1 = C2 × V2</li>
+            <li>Drip rate = (mL/h × drop factor) ÷ 60</li>
+            <li>Markup price = cost × (1 + markup rate)</li>
+            <li>Gross margin = (price − cost) ÷ price × 100</li>
+          </ul>
+        </div>
+        <div class="note">
+          <p><strong>Do not round in the middle.</strong> Carry the full value, then round to the measurable unit at the end. Drops are usually rounded to the nearest whole drop. Follow the exam's instruction when one is given.</p>
+        </div>
+      </aside>
+    </div>
+
+    <h2>How to use this drill</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Write it down</h3>
+        <p>Use paper or a scratch file. Write the units next to every number. If units do not cancel to the unit you want, stop and fix the setup.</p>
+      </article>
+      <article class="card">
+        <h3>Estimate first</h3>
+        <p>If the dose is larger than the stock amount, the volume should be larger. A factor-of-ten error is easier to catch before you multiply.</p>
+      </article>
+      <article class="card">
+        <h3>Review the steps</h3>
+        <p>Do not just read the answer. Compare your setup with the worked steps, then redo a similar question the next day.</p>
+      </article>
+    </div>
+
+    <h2>What is included</h2>
+    <p>The deck has twenty-two questions across days supply, quantity to dispense, concentration, dilution and alligation, IV rates, conversions, and business math. The page stores nothing about you and makes no network requests. Your session accuracy resets when you reload or press reset.</p>
+    <p>The full guide includes twenty worked examples, a fifteen-question practice set with answers, common traps, and AI prompts for checking your setup. Read <a href="../docs/03-pharmacy-math-drills.md">Pharmacy Math Drills: Setup, Worked Answers, and Calm Checks</a>.</p>
+
+    <h2>Next steps</h2>
+    <p>After a math session, do a short flashcard set at <a href="flashcards.html">drug-class flashcards</a>, or record the error in the <a href="printables.html">printable session log</a>.</p>
+
+    <div class="button-row">
+      <a class="button" href="flashcards.html">Next: Flashcards</a>
+      <a class="button ghost" href="../docs/README.md">Full manual index</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <p><strong>After-Shift Pharmacy Technician Study Guide</strong></p>
+        <p>Education only. Not medical or legal advice. Confirm current exam rules with the official certifying body and patient-care questions with a pharmacist.</p>
+      </div>
+      <div>
+        <p><a href="../docs/README.md">Full manual</a> · <a href="../LICENSE">License</a> · <a href="printables.html">Printables</a></p>
+        <p>Copyright (c) 2026 Asdale Dynamics, LLC.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/math-core.js" defer></script>
+  <script src="js/math-drills.js" defer></script>
+</body>
+</html>

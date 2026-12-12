@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive drug-class flashcards for pharmacy technician exam study, with local-only progress saved on your device.">
+  <title>Drug-Class Flashcards | Pharmacy Tech Study</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">After-Shift<span>Pharmacy Tech Study</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="study-schedule.html">Schedule</a>
+        <a href="practice.html">Practice</a>
+        <a href="math-drills.html">Math drills</a>
+        <a href="flashcards.html" aria-current="page">Flashcards</a>
+        <a href="printables.html">Printables</a>
+        <a href="verify.html">Verify</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-intro">
+      <p class="breadcrumb"><a href="index.html">Home</a> / Flashcards</p>
+      <p class="eyebrow">Interactive recall</p>
+      <h1>Drug-class flashcards</h1>
+      <p>Say the class, one use, and one caution before you flip. The deck is a study aid, not a drug reference. Verify every fact with a current reference and a pharmacist.</p>
+      <div class="button-row">
+        <a class="button" href="../docs/04-drug-class-flashcards.md">Read the full guide</a>
+        <a class="button secondary" href="printables.html">Print blank cards</a>
+      </div>
+    </div>
+
+    <div class="notice">
+      <p><strong>Education only.</strong> This is not medical advice, a dosing reference, or a replacement for the pharmacist's counseling. Drug facts change. Confirm details with a current drug reference and your employer's approved resources.</p>
+    </div>
+
+    <section class="tool" aria-labelledby="deck-heading">
+      <h2 id="deck-heading" style="margin-top:0;">Practice the deck</h2>
+      <div class="quiz-meta">
+        <span id="cardCounter">Card 1</span>
+        <span>Got it: <strong id="gotCount">0</strong> · Review: <strong id="reviewCount">0</strong></span>
+      </div>
+      <div class="progress-bar" role="progressbar" aria-label="Deck progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <span id="cardProgress"></span>
+      </div>
+
+      <label class="tool-label" for="systemFilter">Filter by body system or topic</label>
+      <select id="systemFilter">
+        <option value="all">All systems</option>
+      </select>
+
+      <div class="flashcard" style="margin-top:1rem;">
+        <p class="class-line" id="cardClass">Enable JavaScript to use the interactive deck. The full class map is in the flashcard guide.</p>
+        <p class="small" id="cardExamples"></p>
+        <p id="cardUse"></p>
+        <div class="answer hidden" id="cardAnswer">
+          <p><strong>High-yield point:</strong> <span id="cardPoint"></span></p>
+          <p><strong>Monitoring or caution:</strong> <span id="cardMonitoring"></span></p>
+        </div>
+      </div>
+
+      <div class="button-row">
+        <button type="button" id="flipBtn">Show answer</button>
+        <button type="button" class="secondary" id="gotBtn">Got it</button>
+        <button type="button" class="secondary" id="reviewBtn">Review</button>
+        <button type="button" class="ghost" id="nextBtn">Next</button>
+        <button type="button" class="ghost" id="shuffleBtn">Shuffle</button>
+        <button type="button" class="ghost" id="resetBtn">Reset progress</button>
+      </div>
+      <p class="small" id="cardStatus" aria-live="polite" style="margin-top:0.8rem;">Progress is saved only in this browser on this device. No account and no network calls.</p>
+    </section>
+
+    <h2>How to study a card</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Before you flip</h3>
+        <p>Say the class, one common use category, and one caution or monitoring point. If you cannot, mark it for review. Do not flip first.</p>
+      </article>
+      <article class="card">
+        <h3>Interleave</h3>
+        <p>Use "All systems" instead of studying one category to exhaustion. The exam does not label the category for you.</p>
+      </article>
+      <article class="card">
+        <h3>Use the suffix as a clue</h3>
+        <p>-olol often suggests a beta blocker; -pril an ACE inhibitor; -sartan an ARB. Verify the specific drug. Suffixes are clues, not proof.</p>
+      </article>
+      <article class="card">
+        <h3>Keep the deck small</h3>
+        <p>Forty-eight starter cards is enough. Add a card only when a real gap shows up in your missed questions or practice tests.</p>
+      </article>
+    </div>
+
+    <div class="note">
+      <p><strong>What "got it" and "review" mean here.</strong> "Got it" means you produced the class, use, and caution from memory. "Review" means you want to see it again soon. The marks are saved with your browser's local storage. They are not a clinical record and they do not leave this device.</p>
+    </div>
+
+    <h2>What is included</h2>
+    <p>The starter deck covers cardiovascular, diabetes and endocrine, anti-infective, pain and inflammation, mental health, GI and respiratory, and other common classes. Each card includes examples, a broad use category, one high-yield point, and one monitoring or caution point.</p>
+    <p>The full guide explains how to build your own cards, common drug-name confusions, a four-week class plan, and AI prompts for safe quizzing. Read <a href="../docs/04-drug-class-flashcards.md">Drug-Class Flashcards: Recall Without the Cram</a>.</p>
+
+    <h2>Next steps</h2>
+    <p>After a flashcard session, record your confidence in the <a href="printables.html">confidence log</a>, or practice a related math skill at <a href="math-drills.html">math drills</a>.</p>
+
+    <div class="button-row">
+      <a class="button" href="printables.html">Next: Mock exams and trackers</a>
+      <a class="button ghost" href="../docs/README.md">Full manual index</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <p><strong>After-Shift Pharmacy Technician Study Guide</strong></p>
+        <p>Education only. Not medical or legal advice. Confirm current exam rules with the official certifying body and patient-care questions with a pharmacist.</p>
+      </div>
+      <div>
+        <p><a href="../docs/README.md">Full manual</a> · <a href="../LICENSE">License</a> · <a href="printables.html">Printables</a></p>
+        <p>Copyright (c) 2026 Asdale Dynamics, LLC.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/flashcards-data.js" defer></script>
+  <script src="js/flashcards.js" defer></script>
+</body>
+</html>
